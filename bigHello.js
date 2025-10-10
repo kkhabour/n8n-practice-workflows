@@ -10,6 +10,14 @@ const _ = " "; // space
 
 // 5x7 letter glyphs (only what we need for "HELLO WORLD" + basics)
 
+// function to to regnder AA
+function renderBigA(text = "HELLO WORLD") {
+  console.log("[INFO] Rendering big text...");
+  const lines = Array(7)
+    .fill("")
+    .map(() => []);
+}
+
 function renderBigTTT(text = "HELLO WORLD") {
   console.log("[INFO] Rendering big text...");
   const lines = Array(7)
