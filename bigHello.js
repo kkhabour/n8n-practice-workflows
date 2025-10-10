@@ -10,7 +10,12 @@ const _ = " "; // space
 
 // 5x7 letter glyphs (only what we need for "HELLO WORLD" + basics)
 
-function r
+function renderBigTTT(text = "HELLO WORLD") {
+  console.log("[INFO] Rendering big text...");
+  const lines = Array(7)
+    .fill("")
+    .map(() => []);
+
   const upper = text.toUpperCase();
   for (const ch of upper) {
     const glyph = GLYPHS[ch] || GLYPHS["?"];
