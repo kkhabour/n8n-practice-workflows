@@ -10,12 +10,7 @@ const _ = " "; // space
 
 // 5x7 letter glyphs (only what we need for "HELLO WORLD" + basics)
 
-function renderBig(text = "HELLO WORLD") {
-  console.log("[INFO] Rendering big text...");
-  const lines = Array(7)
-    .fill("")
-    .map(() => []);
-
+function r
   const upper = text.toUpperCase();
   for (const ch of upper) {
     const glyph = GLYPHS[ch] || GLYPHS["?"];
